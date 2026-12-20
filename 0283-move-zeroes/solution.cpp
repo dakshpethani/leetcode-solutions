@@ -11,7 +11,11 @@ public:
                 break;
             }
         }
-        if(j!=-1)
+        if(j==-1)
+        {
+            return;
+        }
+        else
         {
             for(int i=j+1;i<n;i++)
         {
@@ -21,7 +25,6 @@ public:
                 j++;
             }
         }
-            
         }
         
 
